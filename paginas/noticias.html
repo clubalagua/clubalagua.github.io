@@ -1,0 +1,13 @@
+---
+layout: web
+title: Noticias del club
+permalink: /noticias/
+---
+<section class="wrap news">
+  <h1>Noticias del club</h1>
+  {% assign temporadas = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {% for temporada in temporadas %}
+    <h2>{{ temporada.name }}</h2>
+    {% for post in temporada.items %}{% include noticia.html %}{% endfor %}
+  {% endfor %}
+</section>

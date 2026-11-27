@@ -1,0 +1,9 @@
+---
+layout: web
+---
+<article class="wrap news story">
+  <a href="/noticias/">← Noticias del club</a>
+  <p class="over"><time datetime="{{ page.date | date: '%F' }}">{{ page.date | date: '%d/%m/%Y' }}</time></p>
+  <h1>{{ page.title | escape }}</h1>
+  {{ content }}
+</article>
