@@ -103,3 +103,22 @@ dd small { font-size:.45em; }
  .agenda-list .result-event { grid-template-columns: 3.5rem 1fr; }
  .result-link { grid-column: 2; justify-self: start; }
 }
+
+.station-panel {
+  display: grid;
+  grid-template-columns: minmax(13rem, 1fr) 2.6fr;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: center;
+  margin: 1.5rem 0;
+  padding: 1.5rem 0;
+  border-block: 1px solid #ffffff59;
+}
+.wind-dial { margin: 0; text-align: center; }
+.wind-dial svg { display: block; width: min(100%, 16rem); margin: auto; }
+.wind-dial strong { margin-left: .35rem; color: var(--sun); }
+.station-readings { margin: 0; border: 0; padding: 0; gap: 1.5rem 1rem; }
+.station-readings dd { font-variant-numeric: tabular-nums; }
+@media (max-width: 740px) {
+  .station-panel { grid-template-columns: 1fr; }
+  .station-readings { grid-template-columns: repeat(2, 1fr); }
+}
