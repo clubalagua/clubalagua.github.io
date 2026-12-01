@@ -105,6 +105,7 @@ dd small { font-size:.45em; }
 }
 
 .station-panel {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(13rem, 1fr) 2.6fr;
   gap: clamp(1.5rem, 5vw, 5rem);
@@ -112,6 +113,20 @@ dd small { font-size:.45em; }
   margin: 1.5rem 0;
   padding: 1.5rem 0;
   border-block: 1px solid #ffffff59;
+}
+.station-offline {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  background: rgb(12 40 54 / 72%);
+}
+.station-offline strong {
+  padding: .6rem 1rem;
+  background: #143749;
+  color: white;
+  font-size: clamp(1.15rem, 3vw, 1.65rem);
 }
 .wind-dial { margin: 0; text-align: center; }
 .wind-dial svg { display: block; width: min(100%, 16rem); margin: auto; }
