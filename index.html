@@ -2,37 +2,38 @@
 <html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Regatas, encuentros de embarcaciones tradicionales y vida del Club Alagua en el Baixo Miño.">
-<title>Actividades en el Baixo Miño · Club Alagua</title>
+<title>Actividades · Club Alagua</title>
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="css/agenda.css"></head><body id="page-top">
+<link rel="stylesheet" href="css/agenda.css"><script src="js/agenda-nav.js" defer></script></head><body id="page-top">
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="mast"><div class="wrap bar">
 <a class="brand" href="index.html"><img src="img/logo-menu.svg" alt="">Club Alagua</a>
-<nav aria-label="Principal"><a href="index.html#actividades">Actividades</a><a href="noticias/index.html">Noticias</a><a href="index.html#meteo">Estación meteo</a><a href="index.html#club">El club</a><a href="index.html#docs">Recursos</a></nav>
+<button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">Menú <span aria-hidden="true">☰</span></button>
+<nav id="primary-nav" aria-label="Principal"><a href="index.html#actividades">Actividades</a><a href="noticias/index.html">Noticias</a><a href="index.html#meteo">Estación meteo</a><a href="index.html#club">El club</a><a href="index.html#docs">Recursos</a></nav>
 </div></header>
 <main id="contenido"><section class="wrap bulletin" id="noticias"><header><h2>Últimas noticias</h2><a href="noticias/index.html">Todas las noticias →</a></header>
 <div class="headlines">
+<article class="news-row">
+  <img class="news-thumb" src="img/cartel-romeria-do-mino-2026.jpg" width="96" height="76" alt="">
+  <time datetime="2026-10-10">10/10/2026</time>
+  <h3><a href="noticias/2026/10/10/navegada-no-mino/index.html">Navegada no Miño</a></h3>
+</article>
 <article class="news-row">
   <img class="news-thumb" src="img/club2.jpg" width="96" height="76" alt="">
   <time datetime="2026-08-29">29/08/2026</time>
   <h3><a href="noticias/2026/08/29/trofeo-elm/index.html">XVI Trofeo ELM Camposancos</a></h3>
 </article>
 <article class="news-row">
-  <img class="news-thumb" src="img/elclub.jpg" width="96" height="76" alt="">
-  <time datetime="2026-07-04">04/07/2026</time>
-  <h3><a href="noticias/2026/07/04/cruceiro-rio-mino/index.html">XVII Cruceiro Río Miño</a></h3>
-</article>
-<article class="news-row">
-  <img class="news-thumb" src="img/club1.jpg" width="96" height="76" alt="">
-  <time datetime="2026-06-13">13/06/2026</time>
-  <h3><a href="noticias/2026/06/13/xuntanza-do-pasaxe/index.html">XVIII Xuntanza de Vela do Pasaxe</a></h3>
+  <img class="news-thumb" src="img/festa-do-mar-combarro-2026.jpg" width="96" height="76" alt="">
+  <time datetime="2026-08-21">21/08/2026</time>
+  <h3><a href="noticias/2026/08/21/festa-do-mar-combarro/index.html">O Club Alagua na Festa do Mar de Combarro</a></h3>
 </article>
 
 </div></section>
 <section id="actividades" class="wrap opening">
 <p class="over">Club náutico · A Guarda</p>
-<h1>Actividades <span>en el Miño</span></h1>
+<h1>Actividades</h1>
 <div class="covers">
 <a class="cover sport" href="#regatas"><img src="img/club2.jpg" alt=""><div><span class="over">Vela deportiva</span><h2>Regatas</h2></div><b aria-hidden="true">↘</b></a>
 <a class="cover wood" href="#tradicionales">
@@ -42,10 +43,12 @@
 <div class="program"><article id="regatas"><p class="over">Vela deportiva</p><h2>Regatas de 2026</h2><ul class="agenda-list"><li class="result-event"><time datetime="2026-06-13">13 jun</time><strong>XVIII Xuntanza de Vela do Pasaxe</strong><a class="result-link" href="https://escora.rfgvela.es/regata/2902512759128" aria-label="Clasificación de XVIII Xuntanza de Vela do Pasaxe">Clasificación ↗</a></li>
 <li class="result-event"><time datetime="2026-07-04">4 jul</time><strong>XVII Cruceiro Río Miño</strong><a class="result-link" href="https://escora.rfgvela.es/regata/2902568227073" aria-label="Clasificación de XVII Cruceiro Río Miño">Clasificación ↗</a></li>
 <li class="result-event"><time datetime="2026-08-29">29 ago</time><strong>XVI Trofeo ELM Camposancos</strong><a class="result-link" href="https://escora.rfgvela.es/regata/2902623695548" aria-label="Clasificación de XVI Trofeo ELM Camposancos">Clasificación ↗</a></li></ul></article>
-<article id="tradicionales"><p class="over">Programación de muestra</p><h2>Salidas en gamela</h2>
-<details><summary>Paseo por Camposancos</summary><p>Salida con la gamela del club para conocer la ribera desde el agua y compartir el manejo de los remos.</p></details>
-<details><summary>Encuentro de embarcaciones tradicionales</summary><p>Una jornada con otras tripulaciones para navegar en compañía y conocer sus embarcaciones.</p></details>
-</article></div>
+<article id="tradicionales"><p class="over">Embarcaciones tradicionales</p><h2>Encuentros de 2026</h2>
+<ul class="agenda-list">
+  <li class="result-event"><span class="agenda-date"><time datetime="2026-06-12">12</time>–<time datetime="2026-06-13">13 jun</time></span><strong>A Rosegha</strong><a class="result-link" href="noticias/2026/06/12/a-rosegha/index.html" aria-label="Noticia sobre A Rosegha">Noticia ↗</a></li>
+  <li class="result-event"><span class="agenda-date"><time datetime="2026-08-21">21</time>–<time datetime="2026-08-23">23 ago</time></span><strong>Festa do Mar de Combarro</strong><a class="result-link" href="noticias/2026/08/21/festa-do-mar-combarro/index.html" aria-label="Noticia sobre Festa do Mar de Combarro">Noticia ↗</a></li>
+  <li class="result-event"><time datetime="2026-10-10">10 oct</time><strong>Navegada no Miño</strong><a class="result-link" href="noticias/2026/10/10/navegada-no-mino/index.html" aria-label="Noticia sobre Navegada no Miño">Noticia ↗</a></li>
+</ul></article></div>
 <details class="archive"><summary>Archivo de actividades · 2018–2025</summary>      <details><summary>Temporada 2025</summary>
         <h3>Regatas</h3><ul class="agenda-list">
           <li class="result-event"><span class="agenda-date">7 jun</span><strong>XVII Xuntanza de Vela do Pasaxe</strong><a class="result-link" href="https://escora.rfgvela.es/regata/2877108924473" aria-label="Clasificación de XVII Xuntanza de Vela do Pasaxe">Clasificación ↗</a></li>
@@ -148,8 +151,19 @@
 </div>
 <div class="links">Consultar también <a href="https://app.weathercloud.net/d0761742162#profile">Weathercloud ↗</a><a href="https://on.windy.com/1gvdr">Windy ↗</a><a href="https://www.windguru.cz/206826">Windguru ↗</a></div></div></section>
 <section class="wrap club" id="club"><div><p class="over">Asociación de Lecer Acuático Guardesa</p><h2>El club</h2>
-<p>Entre Tui y la desembocadura del Miño está nuestra zona de navegación. Desde Camposancos fomentamos la vela ligera y el piragüismo de recreo como asociación sin ánimo de lucro.</p><p>También tenemos una gamela. Con ella organizamos salidas y participamos en encuentros de embarcaciones tradicionales, donde compartimos jornadas de río con otras tripulaciones.</p></div>
-<img src="img/club1.jpg" loading="lazy" alt="Flota de vela ligera navegando en el Miño"></section>
+<div lang="gl">
+<p>O club Alagua (Asociación de Lecer Acuática Guardesa) é unha asociación sen ánimo de lucro coa finalidade de practicar e fomentar os deportes acuáticos no Baixo Miño, principalmente a vela lixeira e a navegación en embarcacións tradicionais.</p>
+<p>Entre as embarcacións tradicionais coas que navegamos está a gamela, unha pequena embarcación de fondo plano vinculada á tradición mariñeira da Guarda.</p>
+<p>A maioría das nosas actividades teñen lugar no TRIM (Tramo Internacional do Río Miño), no tramo comprendido entre Tui e a desembocadura do Miño na praia do Muíño, en Camposancos (A Guarda).</p>
+<p>Na actualidade, o club organiza diversas actividades ao longo do ano, principalmente no período estival, como regatas, paseos e encontros, abertas a todas as persoas que queiran participar.</p>
+<p>Ademais das actividades promovidas polo club, tamén asistimos a eventos organizados por outros clubs e asociacións de Galicia e do norte de Portugal.</p>
+<p>Desde o club queremos animar a todo o mundo a coñecer e a gozar das posibilidades que nos ofrece a contorna acuática da nosa zona.</p>
+<p>Pola nosa banda, poñeremos toda a ilusión e o empeño posibles para achegar o noso medio a quen o desexe dun xeito saudable e respectuoso.</p>
+</div></div>
+<div class="club-photos">
+<img src="img/club1.jpg" loading="lazy" alt="Flota de vela ligera navegando en el Miño">
+<img loading="lazy" lang="gl" src="img/gamela.jpg" width="500" height="333" alt="Gamela con vela branca e a súa tripulación xunto ao dique">
+</div></section>
 <section id="docs" class="resources"><div class="wrap"><h2>Fotos y recursos</h2><details><summary>Fotos</summary><ul><li><a href="https://photos.app.goo.gl/iQFbvNBb7gVCLZAV8">Navegada 22-08-2020</a></li><li><a href="https://photos.app.goo.gl/SjoAWyJFfnxaBf9x8">Trofeo ELM Camposancos 2019</a></li><li><a href="https://photos.app.goo.gl/cZ2z2R17PaU1kkxZ9">Cruceiro Río Miño 2019</a></li></ul></details>
 <details><summary>Reglamentos</summary><ul><li><a href="https://www.dropbox.com/s/y8anzanlx8e6rxm/RRV%202017-2020.pdf?dl=1">Reglamento Regatas 2017-2020</a></li></ul></details>
 <details><summary>Rutas y cartografía</summary><ul><li><a href="routes.html">Derrotero TRIM</a></li></ul></details>
