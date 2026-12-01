@@ -1,6 +1,7 @@
 ---
 image: /img/festa-do-mar-combarro-2026.jpg
 title: "O Club Alagua na Festa do Mar de Combarro"
+lang: gl
 ---
 
 <div lang="gl">

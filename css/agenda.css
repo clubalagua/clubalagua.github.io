@@ -171,3 +171,21 @@ html { scroll-padding-top: 6rem; }
 @media (prefers-reduced-motion: reduce) {
   .mast .bar { transition: none; }
 }
+
+#site-language {
+  padding: .35rem;
+  border: 1px solid currentColor;
+  border-radius: .3rem;
+  background: var(--ink);
+  color: white;
+  font: inherit;
+}
+
+@media (min-width: 861px) {
+  .mast nav { margin-inline-start: auto; }
+  #site-language { order: 1; }
+}
+
+@media (max-width: 860px) {
+  #site-language { margin-inline-start: auto; }
+}

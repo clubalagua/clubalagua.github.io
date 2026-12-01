@@ -1,5 +1,5 @@
 <article class="news-row">
   <img class="news-thumb" src="{{ post.image | default: '/img/elclub.jpg' | relative_url | escape }}" width="96" height="76" alt="">
   <time datetime="{{ post.date | date: '%F' }}">{{ post.date | date: '%d/%m/%Y' }}</time>
-  <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+  <h3 data-original-language lang="{{ post.lang | default: 'es' }}"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
 </article>
