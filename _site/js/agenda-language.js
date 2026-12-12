@@ -25,7 +25,7 @@ Regatas|Regatas|Regattas||Regatas
 Regatas de 2026|Regatas de 2026|2026 regattas||Regatas de 2026
 Embarcaciones tradicionales|Embarcacións tradicionais|Traditional boats||Embarcações tradicionais
 La gamela Insuiña|A gamela Insuiña|The gamela Insuiña||A gamela Insuiña
-Encuentros de 2026|Encontros de 2026|2026 gatherings||Encontros de 2026
+Actividades de 2026|Actividades de 2026|2026 activities||Atividades de 2026
 Archivo de actividades · 2018–2025|Arquivo de actividades · 2018–2025|Activities archive · 2018–2025||Arquivo de atividades · 2018–2025
 Otras actividades|Outras actividades|Other activities||Outras atividades
 Temporada|Tempada|Season||Temporada
