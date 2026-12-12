@@ -14,6 +14,28 @@ navigation.addEventListener('click', (event) => {
   if (event.target.closest('a')) setMenu(false);
 });
 
+function updateCurrentSection() {
+  const currentPath = window.location.pathname.replace(/\/index\.html$/, '/');
+
+  for (const link of navigation.querySelectorAll('a[href]')) {
+    const target = new URL(link.href);
+    const targetPath = target.pathname.replace(/\/index\.html$/, '/');
+    const samePage = currentPath === targetPath;
+    const isCurrent = target.hash
+      ? samePage && target.hash === window.location.hash
+      : samePage || currentPath.startsWith(targetPath);
+
+    if (isCurrent) {
+      link.setAttribute('aria-current', samePage && !target.hash ? 'page' : 'location');
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  }
+}
+
+window.addEventListener('hashchange', updateCurrentSection);
+updateCurrentSection();
+
 mast.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
     setMenu(false);

@@ -30,7 +30,7 @@ summary:hover { text-decoration:underline; }
 .brand img { width:46px; height:46px; object-fit:contain; }
 nav a { font-size:.95rem; text-decoration:none; }
 .mast nav a { padding:.45rem .65rem; border-radius:.3rem; }
-.mast nav a:hover,.mast nav a:focus-visible { background:var(--green); color:white; text-decoration:none; }
+.mast nav a:is(:hover,:focus-visible,[aria-current]) { background:var(--green); color:white; text-decoration:none; }
 h1,h2,h3,dd { font-family:"Barlow Condensed","Arial Narrow",sans-serif; line-height:1.02; margin:0; }
 h1 { font-size:clamp(3rem,6vw,5.4rem); }
 h1 span { color:var(--sea); }
@@ -60,7 +60,7 @@ dd small { font-size:.45em; }
 .club { padding-block:4rem; align-items:center; gap:6%; }
 .club-photos { display:grid; gap:1rem; }
 .club img { display:block; width:100%; height:auto; }
-.resources { background:#087f69; color:white; }
+.resources { background:var(--green); color:white; }
 .resources a:any-link:is(:hover,:focus-visible) { color:inherit; }
 .resources details { border-color:#ffffff80; }
 .resources h2 { margin-bottom:1.2rem; }
