@@ -1,0 +1,12 @@
+timezone: Europe/Madrid
+permalink: /noticias/:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: articulo
+exclude:
+  - REDACCION.md
+  - index.html
+  - noticias/
