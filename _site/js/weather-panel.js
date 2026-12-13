@@ -1,0 +1,94 @@
+import { fetchWeather } from './weather-api.js';
+
+const panel = document.querySelector('#meteo');
+const offline = panel.querySelector('.station-offline');
+const fields = panel.querySelectorAll('[data-reading]');
+const needle = panel.querySelector('[data-wind-needle]');
+const directions = panel.querySelectorAll('.wind-dial text');
+const language = document.getElementById('site-language');
+const refreshInterval = 60 * 1000;
+const requestTimeout = 10 * 1000;
+
+let readings = {};
+let request;
+let refreshTimer;
+let expiryTimer;
+
+function render() {
+  clearTimeout(expiryTimer);
+  const now = Date.now();
+  const format = new Intl.NumberFormat(language.value || document.documentElement.lang, {
+    maximumFractionDigits: 1
+  });
+  let nextExpiry = Infinity;
+
+  function currentValue(name) {
+    const reading = readings[name];
+    if (!reading || reading.expiresAt < now) return null;
+    nextExpiry = Math.min(nextExpiry, reading.expiresAt);
+    return reading.value;
+  }
+
+  for (const field of fields) {
+    const value = currentValue(field.dataset.reading);
+    field.textContent = value === null ? '-' : format.format(value);
+  }
+
+  const direction = currentValue('windDirection');
+  const hasDirection = direction !== null;
+  needle.toggleAttribute('hidden', !hasDirection);
+  if (hasDirection) needle.setAttribute('transform', `rotate(${direction} 120 120)`);
+
+  const cardinal = hasDirection ? Math.round(direction / 45) % directions.length : -1;
+  directions.forEach((label, index) => {
+    label.classList.toggle('wind-cardinal-current', index === cardinal);
+  });
+
+  offline.hidden = Number.isFinite(nextExpiry);
+  if (offline.hidden) expiryTimer = setTimeout(render, nextExpiry - now + 1);
+}
+
+async function refresh() {
+  if (request) return;
+  const controller = new AbortController();
+  request = controller;
+  const timeout = setTimeout(() => controller.abort(), requestTimeout);
+
+  try {
+    const result = await fetchWeather(controller.signal);
+    if (request === controller) readings = result;
+  } catch {
+    if (request === controller) readings = {};
+  } finally {
+    clearTimeout(timeout);
+    if (request === controller) {
+      request = null;
+      render();
+    }
+  }
+}
+
+function start() {
+  refresh();
+  refreshTimer = setInterval(refresh, refreshInterval);
+}
+
+window.addEventListener('pagehide', () => {
+  clearInterval(refreshTimer);
+  request?.abort();
+  request = null;
+  readings = {};
+  render();
+});
+
+window.addEventListener('pageshow', event => {
+  if (event.persisted) start();
+});
+
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible') render();
+});
+
+language.addEventListener('change', render);
+
+start();

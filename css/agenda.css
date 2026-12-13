@@ -136,6 +136,8 @@ dd small { font-size:.45em; }
   place-items: center;
   background: rgb(12 40 54 / 72%);
 }
+.station-offline[hidden],
+.wind-dial [hidden] { display: none; }
 .station-offline strong {
   padding: .6rem 1rem;
   background: #143749;
@@ -144,6 +146,7 @@ dd small { font-size:.45em; }
 }
 .wind-dial { margin: 0; text-align: center; }
 .wind-dial svg { display: block; width: min(100%, 16rem); margin: auto; filter: grayscale(1); }
+.wind-cardinal-current { fill: #ffe399; font-weight: bold; }
 .station-readings { margin: 0; border: 0; padding: 0; gap: 1.5rem 1rem; }
 .station-readings dd { font-variant-numeric: tabular-nums; }
 @media (max-width: 740px) {
