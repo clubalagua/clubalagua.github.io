@@ -145,7 +145,7 @@ dd small { font-size:.45em; }
   font-size: clamp(1.15rem, 3vw, 1.65rem);
 }
 .wind-dial { margin: 0; text-align: center; }
-.wind-dial svg { display: block; width: min(100%, 16rem); margin: auto; filter: grayscale(1); }
+.wind-dial svg { display: block; width: min(100%, 16rem); margin: auto; }
 .wind-cardinal-current { fill: #ffe399; font-weight: bold; }
 .station-readings { margin: 0; border: 0; padding: 0; gap: 1.5rem 1rem; }
 .station-readings dd { font-variant-numeric: tabular-nums; }
