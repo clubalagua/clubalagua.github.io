@@ -111,9 +111,9 @@ permalink: /index.html
       <g fill="currentColor" text-anchor="middle" dominant-baseline="central" font-size="14">
         <text x="120" y="18">N</text><text x="194" y="46">NE</text><text x="222" y="120">E</text>
         <text x="194" y="194">SE</text><text x="120" y="222">S</text><text x="46" y="194">SO</text>
-        <text x="18" y="120">O</text><text x="46" y="46" fill="#ffe399" font-weight="bold">NO</text>
+        <text x="18" y="120">O</text><text x="46" y="46">NO</text>
       </g>
-      <g transform="rotate(315 120 120)">
+      <g data-wind-needle hidden>
         <path d="M120 40l12 80-12 10-12-10z" fill="#ffe399"/>
         <path d="M108 120l12 39 12-39-12 7z" fill="#7fa8b5"/>
       </g>
@@ -121,15 +121,16 @@ permalink: /index.html
     </svg>
   </figure>
   <dl class="station-readings">
-    <div><dt>Viento medio</dt><dd>- <small>kn</small></dd></div>
-    <div><dt>Racha máxima</dt><dd>- <small>kn</small></dd></div>
-    <div><dt>Temperatura</dt><dd>- <small>°C</small></dd></div>
-    <div><dt>Humedad relativa</dt><dd>- <small>%</small></dd></div>
-    <div><dt>Presión atmosférica</dt><dd>- <small>hPa</small></dd></div>
-    <div><dt>Lluvia del día</dt><dd>- <small>mm</small></dd></div>
+    <div><dt>Viento medio</dt><dd><span data-reading="windSpeed">-</span> <small>kn</small></dd></div>
+    <div><dt>Racha máxima</dt><dd><span data-reading="windGust">-</span> <small>kn</small></dd></div>
+    <div><dt>Temperatura</dt><dd><span data-reading="temperature">-</span> <small>°C</small></dd></div>
+    <div><dt>Humedad relativa</dt><dd><span data-reading="humidity">-</span> <small>%</small></dd></div>
+    <div><dt>Presión atmosférica</dt><dd><span data-reading="pressure">-</span> <small>hPa</small></dd></div>
+    <div><dt>Lluvia del día</dt><dd><span data-reading="dailyRain">-</span> <small>mm</small></dd></div>
   </dl>
 </div>
-<div class="links">Predicciones: <a href="https://on.windy.com/1gvdr">Windy ↗</a><a href="https://www.windguru.cz/206826">Windguru ↗</a></div></div></section>
+<div class="links"><span>Predicciones:</span> <a href="https://on.windy.com/1gvdr">Windy ↗</a><a href="https://www.windguru.cz/206826">Windguru ↗</a></div></div></section>
+<script type="module" src="{{ '/js/weather-panel.js' | relative_url }}"></script>
 <section class="wrap club" id="club"><div><h2>El club</h2>
 <div lang="gl">
 <p>O club Alagua (Asociación de Lecer Acuática Guardesa) é unha asociación sen ánimo de lucro coa finalidade de practicar e fomentar os deportes acuáticos no Baixo Miño, principalmente a vela lixeira e a navegación en embarcacións tradicionais.</p>
