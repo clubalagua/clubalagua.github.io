@@ -13,6 +13,7 @@ let readings = {};
 let request;
 let refreshTimer;
 let expiryTimer;
+let lastAttempt;
 
 function render() {
   clearTimeout(expiryTimer);
@@ -45,6 +46,7 @@ function render() {
   });
 
   offline.hidden = Number.isFinite(nextExpiry);
+  offline.style.display = offline.hidden ? 'none' : '';
   if (offline.hidden) expiryTimer = setTimeout(render, nextExpiry - now + 1);
 }
 
@@ -52,6 +54,7 @@ async function refresh() {
   if (request) return;
   const controller = new AbortController();
   request = controller;
+  lastAttempt = performance.now();
   const timeout = setTimeout(() => controller.abort(), requestTimeout);
 
   try {
@@ -86,7 +89,12 @@ window.addEventListener('pageshow', event => {
 });
 
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible') render();
+  if (document.visibilityState !== 'visible') return;
+  render();
+  if (!request && performance.now() - lastAttempt >= refreshInterval) {
+    clearInterval(refreshTimer);
+    start();
+  }
 });
 
 language.addEventListener('change', render);
