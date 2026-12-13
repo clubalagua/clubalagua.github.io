@@ -6,7 +6,7 @@ const fields = panel.querySelectorAll('[data-reading]');
 const needle = panel.querySelector('[data-wind-needle]');
 const directions = panel.querySelectorAll('.wind-dial text');
 const language = document.getElementById('site-language');
-const refreshInterval = 60 * 1000;
+const refreshInterval = 120 * 1000;
 const requestTimeout = 10 * 1000;
 
 let readings = {};
