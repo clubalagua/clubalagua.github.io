@@ -46,6 +46,8 @@ Humedad relativa|Humidade relativa|Relative humidity||Humidade relativa
 Presión atmosférica|Presión atmosférica|Atmospheric pressure||Pressão atmosférica
 Lluvia del día|Chuvia do día|Rainfall today||Precipitação do dia
 Predicciones:|Predicións:|Forecasts:||Previsões:
+En directo:|En directo:|Live:||Em direto:
+Webcam del monte Santa Trega (CRTVG) ↗|Webcam do monte Santa Trega (CRTVG) ↗|Monte Santa Trega webcam (CRTVG) ↗||Webcam do monte Santa Trega (CRTVG) ↗
 Fotos y recursos|Fotos e recursos|Photos and resources||Fotos e recursos
 Fotos|Fotos|Photos||Fotos
 Reglamentos|Regulamentos|Rules||Regulamentos
