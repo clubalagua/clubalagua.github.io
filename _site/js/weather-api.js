@@ -41,7 +41,7 @@ export async function fetchWeather(signal) {
     const expiresAt = measuredAt + maxAge;
     if (validValue(name, value) && Number.isSafeInteger(seconds) && seconds > 0 &&
         measuredAt <= now && expiresAt >= now) {
-      readings[name] = { value, expiresAt };
+      readings[name] = { value, measuredAt, expiresAt };
     }
   }
 

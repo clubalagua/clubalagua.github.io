@@ -47,6 +47,7 @@ Presión atmosférica|Presión atmosférica|Atmospheric pressure||Pressão atmos
 Lluvia del día|Chuvia do día|Rainfall today||Precipitação do dia
 Predicciones:|Predicións:|Forecasts:||Previsões:
 En directo:|En directo:|Live:||Em direto:
+Actualizado:|Actualizado:|Updated:||Atualizado:
 Webcam del monte Santa Trega (CRTVG) ↗|Webcam do monte Santa Trega (CRTVG) ↗|Monte Santa Trega webcam (CRTVG) ↗||Webcam do monte Santa Trega (CRTVG) ↗
 Fotos y recursos|Fotos e recursos|Photos and resources||Fotos e recursos
 Fotos|Fotos|Photos||Fotos

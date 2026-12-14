@@ -53,7 +53,17 @@ details details { margin-left:1rem; }
 .weather,footer,.resources { padding:3rem 0; }
 .weather { background:var(--sea); color:white; }
 dd { color:var(--sun); }
-.station-location { display:flex; align-items:center; gap:.4rem; margin:.6rem 0 0; color:var(--sun); }
+.station-location { display:flex; flex-wrap:wrap; align-items:center; gap:.25rem .4rem; margin:.6rem 0 0; color:var(--sun); }
+.station-live { color:white; font-size:.875em; }
+.station-live::before {
+  content:"";
+  display:inline-block;
+  width:.55em;
+  height:.55em;
+  margin-inline-end:.4em;
+  border-radius:50%;
+  background:#68e58c;
+}
 dl { display:grid; grid-template-columns:repeat(3,1fr); border-block:1px solid #ffffff69; padding:1rem 0; }
 dd { margin:.4rem 0; font-size:clamp(2.2rem,5vw,4rem); }
 dd small { font-size:.45em; }
@@ -136,6 +146,7 @@ dd small { font-size:.45em; }
   place-items: center;
   background: rgb(12 40 54 / 72%);
 }
+.station-live[hidden],
 .station-offline[hidden],
 .wind-dial [hidden] { display: none; }
 .station-offline strong {
