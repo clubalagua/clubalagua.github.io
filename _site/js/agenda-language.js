@@ -48,7 +48,7 @@ Lluvia del día|Chuvia do día|Rainfall today||Precipitação do dia
 Predicciones:|Predicións:|Forecasts:||Previsões:
 En directo:|En directo:|Live:||Em direto:
 Actualizado:|Actualizado:|Updated:||Atualizado:
-Webcam del monte Santa Trega (CRTVG) ↗|Webcam do monte Santa Trega (CRTVG) ↗|Monte Santa Trega webcam (CRTVG) ↗||Webcam do monte Santa Trega (CRTVG) ↗
+Webcam Monte Sta Trega (CRTVG) ↗|Webcam Monte Sta Trega (CRTVG) ↗|Monte Sta Trega webcam (CRTVG) ↗||Webcam Monte Sta Trega (CRTVG) ↗
 Fotos y recursos|Fotos e recursos|Photos and resources||Fotos e recursos
 Fotos|Fotos|Photos||Fotos
 Reglamentos|Regulamentos|Rules||Regulamentos
