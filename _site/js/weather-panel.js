@@ -11,6 +11,7 @@ const language = document.getElementById('site-language');
 const refreshInterval = 120 * 1000;
 const requestTimeout = 10 * 1000;
 
+let connecting = true;
 let readings = {};
 let request;
 let refreshTimer;
@@ -50,6 +51,8 @@ function render() {
     label.classList.toggle('wind-cardinal-current', index === cardinal);
   });
 
+  offline.querySelector('[data-connecting]').hidden = !connecting;
+  offline.querySelector('[data-offline]').hidden = connecting;
   offline.hidden = Number.isFinite(nextExpiry);
   live.hidden = !offline.hidden;
   if (!live.hidden) {
@@ -82,6 +85,7 @@ async function refresh() {
   } finally {
     clearTimeout(timeout);
     if (request === controller) {
+      connecting = false;
       request = null;
       render();
     }
@@ -97,6 +101,7 @@ window.addEventListener('pagehide', () => {
   clearInterval(refreshTimer);
   request?.abort();
   request = null;
+  connecting = true;
   readings = {};
   render();
 });

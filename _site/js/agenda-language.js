@@ -16,6 +16,7 @@ Todas las noticias →|Todas as novas →|All news →||Todas as notícias →
 Noticia ↗|Nova ↗|Read more ↗||Notícia ↗
 Estación meteo|Estación meteo|Weather station||Estação meteorológica
 Estación meteorológica|Estación meteorolóxica|Weather station||Estação meteorológica
+Conectando con la estación|Conectando coa estación|Connecting to the station||A ligar à estação
 estación desconectada|estación desconectada|station offline||estação desligada
 El club|O club|The club||O clube
 Recursos|Recursos|Resources||Recursos
